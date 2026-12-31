@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 92" role="img" aria-label="Zhijie Yi · 易至捷">
+<style>
+text{font-family:Arial,sans-serif;fill:#17191c}
+.sub{fill:#666b71}
+@media(prefers-color-scheme:dark){text{fill:#f3f4f6}.sub{fill:#abb1ba}}
+@media(prefers-reduced-motion:no-preference){
+  .cursor{animation:blink 1.3s ease-in-out 4}
+  .field{animation:cycle 12s infinite both}
+  .two{animation-delay:-8s}.three{animation-delay:-4s}
+}
+@keyframes blink{50%{opacity:0}}
+@keyframes cycle{0%,27%{opacity:1;transform:translateY(0)}33%,93%{opacity:0;transform:translateY(-6px)}94%{opacity:0;transform:translateY(6px)}100%{opacity:1;transform:translateY(0)}}
+</style>
+<text x="0" y="64" font-size="58" font-weight="700" letter-spacing="-2">Zhijie Yi</text>
+<text x="240" y="61" font-size="30" class="sub" letter-spacing="4">易至捷</text>
+<g font-size="21" text-anchor="end" letter-spacing=".6">
+<text x="894" y="55" class="field sub">Artificial intelligence</text>
+<text x="894" y="55" class="field sub two" opacity="0">Human–computer interaction</text>
+<text x="894" y="55" class="field sub three" opacity="0">Human factors</text>
+</g>
+<path class="cursor" stroke="#888" stroke-width="2" d="M908 36v23"/>
+</svg>
