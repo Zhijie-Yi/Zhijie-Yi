@@ -1,22 +1,53 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 92" role="img" aria-label="Zhijie Yi · 易至捷">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 210" role="img" aria-label="Zhijie Yi · 易至捷">
 <style>
-text{font-family:Arial,sans-serif;fill:#17191c}
-.sub{fill:#666b71}
-@media(prefers-color-scheme:dark){text{fill:#f3f4f6}.sub{fill:#abb1ba}}
-@media(prefers-reduced-motion:no-preference){
-  .cursor{animation:blink 1.3s ease-in-out 4}
-  .field{animation:cycle 12s infinite both}
-  .two{animation-delay:-8s}.three{animation-delay:-4s}
+text{font-family:Arial,sans-serif;fill:#102541}
+.paper{fill:#f3f8ff}.accent{color:#1266d5}.sub{fill:#225b9c}
+@media(prefers-color-scheme:dark){
+ .paper{fill:#101b2b}.accent{color:#64bcff}text{fill:#f0f6ff}.sub{fill:#93caff}
 }
-@keyframes blink{50%{opacity:0}}
+@media(prefers-reduced-motion:no-preference){
+ .scan{animation:sweep 6s ease-in-out infinite alternate}
+ .orbit{animation:flow 14s linear infinite}
+ .field{animation:cycle 12s infinite both}
+ .two{animation-delay:-8s}.three{animation-delay:-4s}
+}
+@keyframes flow{to{stroke-dashoffset:-100}}
+@keyframes sweep{from{transform:translateX(-105px)}to{transform:translateX(105px)}}
 @keyframes cycle{0%,27%{opacity:1;transform:translateY(0)}33%,93%{opacity:0;transform:translateY(-6px)}94%{opacity:0;transform:translateY(6px)}100%{opacity:1;transform:translateY(0)}}
 </style>
-<text x="0" y="64" font-size="58" font-weight="700" letter-spacing="-2">Zhijie Yi</text>
-<text x="240" y="61" font-size="30" class="sub" letter-spacing="4">易至捷</text>
-<g font-size="21" text-anchor="end" letter-spacing=".6">
-<text x="894" y="55" class="field sub">Artificial intelligence</text>
-<text x="894" y="55" class="field sub two" opacity="0">Human–computer interaction</text>
-<text x="894" y="55" class="field sub three" opacity="0">Human factors</text>
+<defs>
+<pattern id="grid" width="26" height="26" patternUnits="userSpaceOnUse">
+ <path d="M0 26V0H26" fill="none" stroke="#5796cc" stroke-opacity=".23"/>
+ <circle r="1.7" fill="#5796cc" opacity=".4"/>
+</pattern>
+<linearGradient id="fade"><stop offset=".2" stop-color="white"/><stop offset=".66" stop-color="white" stop-opacity="0"/></linearGradient>
+<mask id="veil"><rect width="920" height="210" fill="url(#fade)"/></mask>
+<linearGradient id="beam" x2="0" y2="1"><stop stop-color="#329aff" stop-opacity="0"/><stop offset=".5" stop-color="#329aff"/><stop offset="1" stop-color="#329aff" stop-opacity="0"/></linearGradient>
+</defs>
+<rect width="920" height="210" rx="16" class="paper"/>
+<rect width="920" height="210" rx="16" fill="url(#grid)"/>
+<rect width="920" height="210" rx="16" class="paper" mask="url(#veil)"/>
+<g class="accent" fill="none" stroke="currentColor">
+ <path d="M40 43h30m6 0h6m6 0h6" stroke-width="4"/>
+ <path d="M552 42V26h16m295 0h16v16M552 168v16h16m295 0h16v-16" opacity=".6" stroke-width="1.6"/>
+ <g transform="translate(716 105) rotate(-18)">
+  <circle r="82" fill="#288bff" fill-opacity=".055" stroke-width="1.6"/>
+  <g opacity=".56">
+   <ellipse rx="76" ry="82"/><ellipse rx="59" ry="82"/><ellipse rx="33" ry="82"/>
+   <path d="M0 -82V82M-82 0H82"/>
+   <ellipse rx="82" ry="20"/><ellipse rx="82" ry="40"/><ellipse rx="82" ry="60"/><ellipse rx="82" ry="76"/>
+  </g>
+  <ellipse rx="150" ry="38" opacity=".47"/>
+  <ellipse rx="150" ry="38" class="orbit" pathLength="100" stroke-dasharray="12 38" stroke-width="2.6"/>
+  <g fill="currentColor"><circle cx="-150" r="4"/><circle cx="150" r="4"/><circle cx="33" cy="37" r="3"/></g>
+ </g>
+ <g class="scan"><path d="M716 10V200" stroke="url(#beam)" stroke-width="2"/><circle cx="716" cy="105" r="4" fill="currentColor" stroke="none"/></g>
 </g>
-<path class="cursor" stroke="#888" stroke-width="2" d="M908 36v23"/>
+<text x="37" y="119" font-size="66" font-weight="700" letter-spacing="-2">Zhijie Yi</text>
+<text x="309" y="115" font-size="31" class="sub" letter-spacing="4">易至捷</text>
+<g font-size="24" letter-spacing=".6">
+<text x="41" y="166" class="field sub">Artificial intelligence</text>
+<text x="41" y="166" class="field sub two" opacity="0">Human–computer interaction</text>
+<text x="41" y="166" class="field sub three" opacity="0">Human factors</text>
+</g>
 </svg>

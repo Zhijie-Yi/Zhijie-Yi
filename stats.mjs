@@ -26,18 +26,18 @@ console.log({contributions:calendar.totalContributions,days,publicOriginals:repo
 function card(file,title,body){
   writeFileSync('assets/'+file+'.svg',`<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 460 186">
 <style>
-svg{color:#202328}text{font-family:Arial,sans-serif;fill:currentColor}
-@media(prefers-color-scheme:dark){svg{color:#e6e9ed}}
+svg{color:#102541}.bar,.label{fill:#1266d5}text{font-family:Arial,sans-serif;fill:currentColor}
+@media(prefers-color-scheme:dark){svg{color:#f0f6ff}.bar,.label{fill:#64bcff}}
 @media(prefers-reduced-motion:no-preference){.bar{transform-box:fill-box;transform-origin:bottom left;animation:grow .85s ease-out both}.row{animation-name:extend}}
 @keyframes grow{from{transform:scaleY(0)}}
 @keyframes extend{from{transform:scaleX(0)}}
 </style>
-<rect x="1" y="1" width="458" height="184" rx="15" fill="none" stroke="#868c94" stroke-opacity=".4"/>
-<text x="24" y="35" font-size="15" font-weight="bold" letter-spacing="1.8" opacity=".76">${title}</text>
+<rect x="1" y="1" width="458" height="184" rx="15" fill="#378eff" fill-opacity=".045" stroke="#5796cc" stroke-opacity=".4"/>
+<path class="label" d="M24 23h4v13h-4zm8 0h4v13h-4z"/><text class="label" x="46" y="35" font-size="15" font-weight="bold" letter-spacing="1.8" opacity=".96">${title}</text>
 ${body}
 </svg>\n`)
 }
-card('activity','PAST YEAR',`<text x="23" y="85" font-size="39" font-weight="bold">${calendar.totalContributions}<tspan font-size="18" font-weight="normal"> contributions</tspan></text>
+card('activity','PAST YEAR',`<text x="23" y="85" font-size="39" font-weight="bold">${calendar.totalContributions}<tspan dx="7" font-size="18" font-weight="normal">contributions</tspan></text>
 <text x="435" y="84" text-anchor="end" font-size="17" opacity=".78">${days} active days</text>
 `+totals.map((v,i)=>{
   const h=3+53*Math.sqrt(v/Math.max(1,...totals))
