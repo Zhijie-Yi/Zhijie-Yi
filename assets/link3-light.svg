@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 48">
+<style>@media(prefers-reduced-motion:no-preference){
+.cursor{animation:blink 1.3s steps(1) infinite}.eyes{animation:wink 5.4s steps(1) infinite}
+.plot{transform-box:fill-box;transform-origin:left bottom;animation:grow .85s ease-out both}}
+@keyframes blink{50%{opacity:0}}@keyframes wink{0%,94%,98%,100%{opacity:0}95%{opacity:1}}
+@keyframes grow{from{transform:scaleY(0)}}</style>
+<rect x="0" y="0" width="220" height="48" fill="#ffffff"/><rect x="14" y="18" width="12" height="12" fill="#f7b91f"/><text x="40" y="31" font-size="20" fill="#111216" font-weight="700" font-family="Consolas,monospace">Email</text><text x="186" y="32" font-size="23" fill="#111216" font-weight="400" font-family="Arial,sans-serif">↗</text><rect x="1" y="1" width="218" height="46" fill="none" stroke="#171717" stroke-width="2"/></svg>
