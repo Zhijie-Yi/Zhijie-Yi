@@ -8,8 +8,8 @@ svg{color:#202328}text{font-family:Arial,sans-serif;fill:currentColor}
 </style>
 <rect x="1" y="1" width="458" height="184" rx="15" fill="none" stroke="#868c94" stroke-opacity=".4"/>
 <text x="24" y="35" font-size="15" font-weight="bold" letter-spacing="1.8" opacity=".76">PAST YEAR</text>
-<text x="23" y="85" font-size="39" font-weight="bold">35<tspan font-size="18" font-weight="normal"> contributions</tspan></text>
-<text x="435" y="84" text-anchor="end" font-size="17" opacity=".78">5 active days</text>
+<text x="23" y="85" font-size="39" font-weight="bold">29<tspan font-size="18" font-weight="normal"> contributions</tspan></text>
+<text x="435" y="84" text-anchor="end" font-size="17" opacity=".78">6 active days</text>
 <rect class="bar" x="24.0" y="156.0" width="5" height="3.0" rx="2" fill="currentColor" opacity="0.18" style="animation-delay:0ms"/>
 <rect class="bar" x="31.8" y="156.0" width="5" height="3.0" rx="2" fill="currentColor" opacity="0.18" style="animation-delay:10ms"/>
 <rect class="bar" x="39.5" y="156.0" width="5" height="3.0" rx="2" fill="currentColor" opacity="0.18" style="animation-delay:20ms"/>
@@ -58,8 +58,8 @@ svg{color:#202328}text{font-family:Arial,sans-serif;fill:currentColor}
 <rect class="bar" x="373.8" y="156.0" width="5" height="3.0" rx="2" fill="currentColor" opacity="0.18" style="animation-delay:450ms"/>
 <rect class="bar" x="381.6" y="156.0" width="5" height="3.0" rx="2" fill="currentColor" opacity="0.18" style="animation-delay:460ms"/>
 <rect class="bar" x="389.4" y="156.0" width="5" height="3.0" rx="2" fill="currentColor" opacity="0.18" style="animation-delay:470ms"/>
-<rect class="bar" x="397.1" y="116.9" width="5" height="42.1" rx="2" fill="currentColor" opacity="0.88" style="animation-delay:480ms"/>
-<rect class="bar" x="404.9" y="144.7" width="5" height="14.3" rx="2" fill="currentColor" opacity="0.88" style="animation-delay:490ms"/>
+<rect class="bar" x="397.1" y="110.1" width="5" height="48.9" rx="2" fill="currentColor" opacity="0.88" style="animation-delay:480ms"/>
+<rect class="bar" x="404.9" y="142.8" width="5" height="16.3" rx="2" fill="currentColor" opacity="0.88" style="animation-delay:490ms"/>
 <rect class="bar" x="412.7" y="156.0" width="5" height="3.0" rx="2" fill="currentColor" opacity="0.18" style="animation-delay:500ms"/>
 <rect class="bar" x="420.5" y="156.0" width="5" height="3.0" rx="2" fill="currentColor" opacity="0.18" style="animation-delay:510ms"/>
 <rect class="bar" x="428.2" y="103.0" width="5" height="56.0" rx="2" fill="currentColor" opacity="0.88" style="animation-delay:520ms"/>
